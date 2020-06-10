@@ -1,6 +1,6 @@
 # Links
 
-Here We will share you the best links in web to learn from them.
+Here We will share you the best links we found in web to learn from them.
 
 ## Codes
 [github repository](https://github.com/30stomercury/Automatic_Speech_Recognition) <br>
