@@ -12,9 +12,9 @@ as it says you should install python3 | Git Large Files | Mac or Linux Environme
 
 As you continue as it's documentation you may face some errors which are not covered in doc.<br> in this cases you can use Mozilla [Forum](https://discourse.mozilla.org/c/deep-speech/247). <br><br>
 
-And here are some more errors which we faced : 
-Error for installing libraries <p> solution : if You are in Iran check your VPN . it should be on.</p>
-After Doing all Steps as documentation there was error for training. <p> SOULTION : First time you clone the repository , some files do not exist. So you need to fetch or pull it One more time. `git pull repoLink  |  git fetch repoLink` </p>
+And here are some more errors which we faced : <br>
+-1- ) Error for installing libraries <p> solution : if You are in Iran check your VPN . it should be on.</p>
+-2- ) After Doing all Steps as documentation there was error for training. <p> solution : First time you clone the repository , some files do not exist. So you need to fetch or pull it One more time. `git pull repoLink  |  git fetch repoLink` </p>
 
 # Step 3
 
