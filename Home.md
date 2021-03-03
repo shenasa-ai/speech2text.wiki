@@ -36,21 +36,4 @@ Here We will share you the best links we found in web to learn from them.
 
 
 ## Create DataSet Guide
-Read Our Doc in Tutorial Folder of this repo.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Read Our main readme file of this repo. you'll find useful scripts and sources there.
